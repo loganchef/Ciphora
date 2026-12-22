@@ -28,12 +28,8 @@ jobs:
             arch: x64
             platform: linux
           - os: macos-latest
-            target: x86_64-apple-darwin
-            arch: x64
-            platform: macos
-          - os: macos-latest
-            target: aarch64-apple-darwin
-            arch: arm64
+            target: universal-apple-darwin
+            arch: universal
             platform: macos
 
     runs-on: ${{ matrix.os }}
@@ -51,7 +47,7 @@ jobs:
       - name: Install Rust stable
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: ${{ matrix.target }}
+          targets: ${{ matrix.target == 'universal-apple-darwin' && 'aarch64-apple-darwin,x86_64-apple-darwin' || matrix.target }}
 
       - name: Install Linux system dependencies
         if: matrix.platform == 'linux'
@@ -86,8 +82,7 @@ jobs:
 
             - **Windows x64**: `Ciphora_*_x64-setup.exe`
             - **Windows x86**: `Ciphora_*_x86-setup.exe`
-            - **macOS Apple Silicon**: `Ciphora_*_aarch64.dmg`
-            - **macOS Intel**: `Ciphora_*_x64.dmg`
+            - **macOS**: `Ciphora_*_universal.dmg`（Apple Silicon 与 Intel 通用）
             - **Linux**: `Ciphora_*_amd64.AppImage` 或 `.deb`
             - **Android**: `Ciphora_*.apk`
             - **iOS**: `Ciphora_*.ipa`（需要自签或 TestFlight）

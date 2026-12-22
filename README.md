@@ -250,8 +250,7 @@ Get the installer for your platform from [Releases](https://github.com/loganchef
 | ------------------- | -------------------------- |
 | Windows x64         | `Ciphora_*_x64-setup.exe`  |
 | Windows x86         | `Ciphora_*_x86-setup.exe`  |
-| macOS Apple Silicon | `Ciphora_*_aarch64.dmg`    |
-| macOS Intel         | `Ciphora_*_x64.dmg`        |
+| macOS (Universal)   | `Ciphora_*_universal.dmg`  |
 | Linux               | `Ciphora_*_amd64.AppImage` |
 | Android             | `Ciphora_*.apk`            |
 | iOS                 | `Ciphora_*.ipa`            |
