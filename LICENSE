@@ -6,86 +6,376 @@ SPDX-License-Identifier: LicenseRef-AlephN-ARL-1.0
 
 ------------------------------------------------------------------------
 
-AlephN Reciprocal License
+# AlephN Reciprocal License
+
 Version 1.0
+
 https://alephn.org
 
-1. Definitions
-Licensor means a person or entity authorized to grant the intellectual property rights covered by this License. 
-Licensee means a person or entity exercising permissions granted under this License. 
-Licensed Material means software, documentation, data, model weights, technical specifications, or other material expressly designated as subject to this License. 
-Covered Act means an act involving Licensed Material that requires authorization from the Licensor under applicable copyright, patent, database, or other intellectual property law.
-General-Purpose AI System means an AI system capable of performing a broad range of materially distinct tasks across multiple domains, or capable of being adapted for such tasks, regardless of its architecture, parameter count, deployment method, or commercial designation. 
-Covered Provider means an entity that develops, commissions, controls, or makes available such a system as a model, platform, API, hosted service, or substantially equivalent offering. An entity does not become a Covered Provider solely by integrating a third-party AI system into an application with a substantially limited and specific purpose.
-Protected Activity means an activity described in Section 3. 
-Restrictive Practice means a policy, contractual restriction, technical measure, or operational practice prohibited under Section 4 and not permitted under Section 5. 
-Control means the direct or indirect ability to determine an entity's management or relevant operational decisions through ownership, voting rights, contractual arrangements, or equivalent authority. 
-Restricted Entity means a Covered Provider maintaining a Restrictive Practice, or an affiliated entity meeting the conditions of Section 6.
+## 1. Definitions
 
-2. Grant of Rights
-Subject to this License, each Licensor grants each eligible Licensee a worldwide, non-exclusive, royalty-free license, for the duration of the applicable intellectual property rights, to use, reproduce, modify, adapt, distribute, display, perform, and commercially exploit Licensed Material. This grant includes commercial and non-commercial use, proprietary development, artificial intelligence training, fine-tuning, evaluation, inference, knowledge transfer, and model distillation.
-Each Licensor additionally grants a patent license under claims that it is authorized to license and that are necessarily infringed by the Licensed Material as supplied by that Licensor. Where applicable, the grant includes database extraction and reutilization rights controlled by the Licensor.
-A Restricted Entity receives no authorization to undertake Covered Acts under this License, subject to Section 8. Eligibility applies at the entity level, regardless of whether Licensed Material is used in connection with the AI system or service giving rise to the restriction.
-No Licensee is required to disclose proprietary source code, model weights, training datasets, confidential information, or trade secrets, or to provide free services or unlimited computing resources. A resulting model, product, or output does not automatically become Licensed Material solely because Licensed Material was used in its development. Rights in protected portions incorporated into such material remain subject to applicable law and this License. All rights not expressly granted are reserved.
+Licensor means a person or entity authorized to grant the intellectual
+property rights covered by this License.
 
-3. Protected Activities
-Protected Activities include independent scientific, technical, and commercial research; evaluation, benchmarking, reproducibility testing, comparative analysis, and responsible safety and security research; development, training, fine-tuning, evaluation, improvement, and distillation of artificial intelligence systems; use of lawfully accessed AI outputs for synthetic data generation, knowledge transfer, model training, and competitive development; development of competing products, services, and technologies; and lawful publication of research findings, evaluations, comparisons, criticism, and reproducibility results.
-An output is lawfully accessed for purposes of this License where its acquisition does not involve unlawful access, fraud, unauthorized circumvention of access controls, or other independently unlawful conduct. A contractual restriction that would otherwise constitute a Restrictive Practice under Section 4 shall not, solely by its existence or alleged violation, render an activity or output ineligible for protection under this Section. This definition applies solely to eligibility under this License. It does not invalidate third-party contracts, grant rights in third-party material, or authorize conduct independently prohibited by applicable law. Commercial purpose, competitive intent, or organizational affiliation shall not, by itself, remove an activity from protection.
+Licensee means a person or entity exercising permissions granted under this
+License.
 
-4. Restrictive Practices
-A Covered Provider maintains a Restrictive Practice where it imposes, maintains, or enforces any of the following, except as permitted under Section 5:
+Licensed Material means software, documentation, data, model weights,
+technical specifications, or other material expressly designated as subject
+to this License.
+
+Covered Act means an act involving Licensed Material that requires
+authorization from the Licensor under applicable copyright, patent,
+database, or other intellectual property law.
+
+General-Purpose AI System means an AI system capable of performing a broad
+range of materially distinct tasks across multiple domains, or capable of
+being adapted for such tasks, regardless of its architecture, parameter
+count, deployment method, or commercial designation.
+
+Covered Provider means an entity that develops, commissions, controls, or
+makes available such a system as a model, platform, API, hosted service, or
+substantially equivalent offering. An entity does not become a Covered
+Provider solely by integrating a third-party AI system into an application
+with a substantially limited and specific purpose.
+
+Protected Activity means an activity described in Section 3.
+
+Restrictive Practice means a policy, contractual restriction, technical
+measure, or operational practice prohibited under Section 4 and not
+permitted under Section 5.
+
+Control means the direct or indirect ability to determine an entity's
+management or relevant operational decisions through ownership, voting
+rights, contractual arrangements, or equivalent authority.
+
+Restricted Entity means a Covered Provider maintaining a Restrictive
+Practice, or an affiliated entity meeting the conditions of Section 6.
+
+## 2. Grant of Rights
+
+Subject to this License, each Licensor grants each eligible Licensee a
+worldwide, non-exclusive, royalty-free license, for the duration of the
+applicable intellectual property rights, to use, reproduce, modify, adapt,
+distribute, display, perform, and commercially exploit Licensed Material.
+
+This grant includes commercial and non-commercial use, proprietary
+development, artificial intelligence training, fine-tuning, evaluation,
+inference, knowledge transfer, and model distillation.
+
+Each Licensor additionally grants a patent license under claims that it is
+authorized to license and that are necessarily infringed by the Licensed
+Material as supplied by that Licensor. Where applicable, the grant includes
+database extraction and reutilization rights controlled by the Licensor.
+
+A Restricted Entity receives no authorization to undertake Covered Acts
+under this License, subject to Section 8. Eligibility applies at the entity
+level, regardless of whether Licensed Material is used in connection with
+the AI system or service giving rise to the restriction.
+
+No Licensee is required to disclose proprietary source code, model weights,
+training datasets, confidential information, or trade secrets, or to provide
+free services or unlimited computing resources.
+
+A resulting model, product, or output does not automatically become Licensed
+Material solely because Licensed Material was used in its development.
+Rights in protected portions incorporated into such material remain subject
+to applicable law and this License.
+
+All rights not expressly granted are reserved.
+
+## 3. Protected Activities
+
+Protected Activities include independent scientific, technical, and
+commercial research;
+
+evaluation, benchmarking, reproducibility testing, comparative analysis, and
+responsible safety and security research;
+
+development, training, fine-tuning, evaluation, improvement, and
+distillation of artificial intelligence systems;
+
+use of lawfully accessed AI outputs for synthetic data generation, knowledge
+transfer, model training, and competitive development;
+
+development of competing products, services, and technologies;
+
+and lawful publication of research findings, evaluations, comparisons,
+criticism, and reproducibility results.
+
+An output is lawfully accessed for purposes of this License where its
+acquisition does not involve unlawful access, fraud, unauthorized
+circumvention of access controls, or other independently unlawful conduct.
+
+A contractual restriction that would otherwise constitute a Restrictive
+Practice under Section 4 shall not, solely by its existence or alleged
+violation, render an activity or output ineligible for protection under this
+Section.
+
+This definition applies solely to eligibility under this License. It does
+not invalidate third-party contracts, grant rights in third-party material,
+or authorize conduct independently prohibited by applicable law.
+
+Commercial purpose, competitive intent, or organizational affiliation shall
+not, by itself, remove an activity from protection.
+
+## 4. Restrictive Practices
+
+A Covered Provider maintains a Restrictive Practice where it imposes,
+maintains, or enforces any of the following, except as permitted under
+Section 5:
+
 (a) a general prohibition or material restriction on Protected Activities;
-(b) restrictions on the use of lawfully accessed outputs for developing, training, improving, evaluating, or distilling another AI system;
-(c) restrictions imposed solely or substantially because an activity involves commercial competition or the development of competing technologies;
-(d) restrictions on independent evaluation, benchmarking, or lawful publication of research findings;
-(e) material and undisclosed reductions in advertised model capabilities, reasoning resources, or functional access that materially misrepresent the service delivered;
-(f) discriminatory capability reductions or access restrictions imposed on users principally because they engage in Protected Activities or develop competing technologies;
-(g) representation of a materially reduced or substituted AI system as an equivalent system where that representation is materially misleading;
-(h) technical, contractual, or organizational measures having substantially equivalent restrictive effects.
-A practice shall be assessed according to its substantive effect, irrespective of its designation. An express prohibition may constitute a Restrictive Practice without evidence of individual enforcement, internal research activity, actual competitive harm, or economic loss. A Covered Provider shall not avoid classification solely by delegating the relevant policy or technical measure to another entity. Transparent product differentiation, disclosed model routing, ordinary performance variability, reasonable resource allocation, and accurately represented service tiers do not independently constitute Restrictive Practices.
 
-5. Limited Exceptions
-A restriction otherwise falling within Section 4 is permitted only where required by applicable law or where all of the following conditions are satisfied:
-(a) Specificity (identifiable activity and risk of material harm or legitimate operational necessity);
-(b) Substantiation (reasonably verifiable factual, technical, or legal grounds);
+(b) restrictions on the use of lawfully accessed outputs for developing,
+training, improving, evaluating, or distilling another AI system;
+
+(c) restrictions imposed solely or substantially because an activity
+involves commercial competition or the development of competing
+technologies;
+
+(d) restrictions on independent evaluation, benchmarking, or lawful
+publication of research findings;
+
+(e) material and undisclosed reductions in advertised model capabilities,
+reasoning resources, or functional access that materially misrepresent the
+service delivered;
+
+(f) discriminatory capability reductions or access restrictions imposed on
+users principally because they engage in Protected Activities or develop
+competing technologies;
+
+(g) representation of a materially reduced or substituted AI system as an
+equivalent system where that representation is materially misleading;
+
+(h) technical, contractual, or organizational measures having substantially
+equivalent restrictive effects.
+
+A practice shall be assessed according to its substantive effect,
+irrespective of its designation.
+
+An express prohibition may constitute a Restrictive Practice without
+evidence of individual enforcement, internal research activity, actual
+competitive harm, or economic loss. A Covered Provider shall not avoid
+classification solely by delegating the relevant policy or technical measure
+to another entity.
+
+Transparent product differentiation, disclosed model routing, ordinary
+performance variability, reasonable resource allocation, and accurately
+represented service tiers do not independently constitute Restrictive
+Practices.
+
+## 5. Limited Exceptions
+
+A restriction otherwise falling within Section 4 is permitted only where
+required by applicable law or where all of the following conditions are
+satisfied:
+
+(a) Specificity (identifiable activity and risk of material harm or
+legitimate operational necessity);
+
+(b) Substantiation (reasonably verifiable factual, technical, or legal
+grounds);
+
 (c) Necessity;
+
 (d) Proportionality in scope, severity and duration;
-(e) Consistency across comparable activities and risks without discrimination based solely on competitive status;
-(f) Minimal restriction (no reasonably available comparably effective less restrictive alternative); and
-(g) Transparency to affected users, except where disclosure would create material harm or violate applicable law.
-Permitted purposes may include safety, security, privacy, protection of enforceable third-party rights, prevention of fraud, service integrity, and reasonable management of computational resources. Protection of market share, preservation of competitive advantage, prevention of lawful competition, avoidance of lawful criticism, and generalized assertions of safety shall not, by themselves, establish a permitted exception. A unilateral designation of an activity as unsafe does not establish compliance.
-A Licensee relying upon an exception shall maintain reasonable supporting documentation and, following a substantiated notice under Section 8, provide a reasonably sufficient explanation. Temporary emergency measures are permitted where reasonably necessary to address imminent or material harm and shall be reviewed without unreasonable delay. Nothing herein requires disclosure of exploitable vulnerabilities, personal information, trade secrets, or confidential security information. Reasonable confidential substantiation or independent verification may be used.
 
-6. Affiliated Entities and Anti-Circumvention
-An entity shall be treated as a Restricted Entity where (a) it controls, is controlled by, or is under common Control with a Restricted Entity; and (b) it participates in an integrated technical or operational arrangement with that Restricted Entity involving development, training, transfer, licensing, operation, or material improvement of AI systems, including sharing model weights, training data, core research outputs, specialized computational infrastructure, or technical personnel.
-Classification shall not require proof of a purpose of circumvention. Common ownership alone is insufficient. An affiliated entity may remain independently eligible where effective and demonstrable operational and technical separation prevents the relevant sharing, transfer, or integrated use. Separate incorporation or formal allocation of responsibilities does not establish independence where substantive integration continues.
-No Licensee may knowingly enable a Restricted Entity to undertake otherwise unauthorized Covered Acts through agency, outsourcing, procurement, intermediary arrangements, or transfers. Ordinary independent commercial relationships without participation in unauthorized Covered Acts do not independently establish restricted status. This Section determines eligibility and does not independently impose corporate-group liability.
+(e) Consistency across comparable activities and risks without
+discrimination based solely on competitive status;
 
-7. Distribution and Attribution
-A Licensee distributing Licensed Material shall preserve applicable copyright, patent, attribution, and licensing notices and provide a copy of this License or a durable reference to its complete text. Distributed modifications shall be identified as modified material. Separate terms may apply to independently protected contributions but shall not purport to remove permissions granted directly by the original Licensor in original Licensed Material. Each eligible recipient receives authorization directly from the applicable Licensor. A distributor need not investigate every recipient unless knowingly participating in unauthorized conduct under Section 6. No trademark rights are granted except as necessary for accurate attribution and identification. No distribution or use implies endorsement, certification, or affiliation.
+(f) Minimal restriction (no reasonably available comparably effective less
+restrictive alternative); and
 
-8. Compliance, Termination, and Reinstatement
-Eligibility is determined under the objective conditions of this License. Public service terms, official policies, authenticated statements, contractual documents, and verifiable technical observations may constitute evidence. No proof of contribution to a particular model, training process, product, or service is required to determine eligibility. A Covered Act must nevertheless be established where required by law.
-A substantiated notice shall identify the Licensed Material, alleged Covered Act, relevant restriction or violation, and available supporting evidence. A Licensee receiving such notice shall respond within thirty calendar days, including grounds for any exception or operational independence.
-An initially ineligible entity receives no authorization. A previously eligible Licensee becoming ineligible has sixty calendar days from the effective change to restore eligibility, with authorization continuing solely for maintaining existing operations and achieving compliance without material expansion. Other remediable material breaches have sixty calendar days following substantiated notice. Authorization terminates at expiration if compliance has not been restored. Following a first remediable violation, authorization is reinstated prospectively upon complete remediation and restoration of eligibility. Repeated material violations may require express written reinstatement. Termination does not retroactively invalidate authorized acts or automatically terminate independent downstream authorization. Nothing prevents lawful emergency relief, evidence preservation, or enforcement against unauthorized acts. Mandatory evidentiary burdens, judicial procedures, and statutory remedies remain unchanged.
+(g) Transparency to affected users, except where disclosure would create
+material harm or violate applicable law.
 
-9. Separate Authorization and Patents
-A Licensor may grant separate written authorization to any person or entity, including a Restricted Entity. No entity is entitled to such authorization. AlephN may grant authorization only for rights it owns or is authorized to license. If a Licensee initiates patent litigation alleging that Licensed Material as supplied necessarily infringes a patent, the patent license under Section 2 terminates upon commencement to the extent permitted by law. This does not apply solely to defending against a patent claim or challenging validity of a patent asserted against the Licensee.
+Permitted purposes may include safety, security, privacy, protection of
+enforceable third-party rights, prevention of fraud, service integrity, and
+reasonable management of computational resources.
 
-10. Disclaimer of Warranty and Limitation of Liability
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSED MATERIAL AND THIS LICENSE ARE PROVIDED “AS IS”, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, RELIABILITY, SECURITY, AND ENFORCEABILITY.
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, NO LICENSOR, CONTRIBUTOR, OR LICENSE MAINTAINER SHALL BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATING TO THE LICENSED MATERIAL OR THIS LICENSE, WHETHER IN CONTRACT, TORT, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-For purposes of this Section, a License Maintainer means AlephN or any person or entity responsible for drafting, maintaining, publishing, or providing general interpretive guidance concerning this License. The maintenance, publication, interpretation, or administration of this License does not, by itself, establish ownership of Licensed Material, responsibility for a Licensee's conduct, or authority to act on behalf of a Licensor.
-NOTHING IN THIS LICENSE EXCLUDES OR LIMITS LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.
+Protection of market share, preservation of competitive advantage,
+prevention of lawful competition, avoidance of lawful criticism, and
+generalized assertions of safety shall not, by themselves, establish a
+permitted exception. A unilateral designation of an activity as unsafe does
+not establish compliance.
 
-11. General Provisions
-This License does not restrict activities independently lawful without authorization, including statutory exceptions and limitations. Sections 2 through 7 define the scope and conditions of intellectual property authorization. Procedural and documentation obligations operate as contractual obligations to the extent enforceable. Breach of a contractual obligation does not independently establish infringement unless applicable legal requirements are satisfied. Nothing requires conduct prohibited by competition, antitrust, or other mandatory law. Invalid provisions are severable to the extent the remainder can operate independently. Failure to enforce is not a general waiver. The expressly designated version governs; later versions, assessments, guidance, and organizational policies do not independently modify its conditions. No registry independently creates restricted status. English is authoritative unless law requires otherwise or the Licensor expressly agrees otherwise. No agency, partnership, affiliation, or independently enforceable third-party rights are established. No exclusive jurisdiction is designated.
-END OF TERMS AND CONDITIONS
+A Licensee relying upon an exception shall maintain reasonable supporting
+documentation and, following a substantiated notice under Section 8, provide
+a reasonably sufficient explanation.
 
-APPENDIX: How to Apply
-Copyright (c) [yyyy] [name]
+Temporary emergency measures are permitted where reasonably necessary to
+address imminent or material harm and shall be reviewed without unreasonable
+delay.
+
+Nothing herein requires disclosure of exploitable vulnerabilities, personal
+information, trade secrets, or confidential security information. Reasonable
+confidential substantiation or independent verification may be used.
+
+## 6. Affiliated Entities and Anti-Circumvention
+
+An entity shall be treated as a Restricted Entity where
+
+(a) it controls, is controlled by, or is under common Control with a
+Restricted Entity; and
+
+(b) it participates in an integrated technical or operational arrangement
+with that Restricted Entity involving development, training, transfer,
+licensing, operation, or material improvement of AI systems, including
+sharing model weights, training data, core research outputs, specialized
+computational infrastructure, or technical personnel.
+
+Classification shall not require proof of a purpose of circumvention. Common
+ownership alone is insufficient.
+
+An affiliated entity may remain independently eligible where effective and
+demonstrable operational and technical separation prevents the relevant
+sharing, transfer, or integrated use. Separate incorporation or formal
+allocation of responsibilities does not establish independence where
+substantive integration continues.
+
+No Licensee may knowingly enable a Restricted Entity to undertake otherwise
+unauthorized Covered Acts through agency, outsourcing, procurement,
+intermediary arrangements, or transfers.
+
+Ordinary independent commercial relationships without participation in
+unauthorized Covered Acts do not independently establish restricted status.
+
+This Section determines eligibility and does not independently impose
+corporate-group liability.
+
+## 7. Distribution and Attribution
+
+A Licensee distributing Licensed Material shall preserve applicable
+copyright, patent, attribution, and licensing notices and provide a copy of
+this License or a durable reference to its complete text. Distributed
+modifications shall be identified as modified material.
+
+Separate terms may apply to independently protected contributions but shall
+not purport to remove permissions granted directly by the original Licensor
+in original Licensed Material. Each eligible recipient receives
+authorization directly from the applicable Licensor.
+
+A distributor need not investigate every recipient unless knowingly
+participating in unauthorized conduct under Section 6.
+
+No trademark rights are granted except as necessary for accurate attribution
+and identification. No distribution or use implies endorsement,
+certification, or affiliation.
+
+## 8. Compliance, Termination, and Reinstatement
+
+Eligibility is determined under the objective conditions of this License.
+Public service terms, official policies, authenticated statements,
+contractual documents, and verifiable technical observations may constitute
+evidence.
+
+No proof of contribution to a particular model, training process, product,
+or service is required to determine eligibility. A Covered Act must
+nevertheless be established where required by law.
+
+A substantiated notice shall identify the Licensed Material, alleged Covered
+Act, relevant restriction or violation, and available supporting evidence. A
+Licensee receiving such notice shall respond within thirty calendar days,
+including grounds for any exception or operational independence.
+
+An initially ineligible entity receives no authorization.
+
+A previously eligible Licensee becoming ineligible has sixty calendar days
+from the effective change to restore eligibility, with authorization
+continuing solely for maintaining existing operations and achieving
+compliance without material expansion.
+
+Other remediable material breaches have sixty calendar days following
+substantiated notice. Authorization terminates at expiration if compliance
+has not been restored.
+
+Following a first remediable violation, authorization is reinstated
+prospectively upon complete remediation and restoration of eligibility.
+Repeated material violations may require express written reinstatement.
+
+Termination does not retroactively invalidate authorized acts or
+automatically terminate independent downstream authorization.
+
+Nothing prevents lawful emergency relief, evidence preservation, or
+enforcement against unauthorized acts. Mandatory evidentiary burdens,
+judicial procedures, and statutory remedies remain unchanged.
+
+## 9. Separate Authorization and Patents
+
+A Licensor may grant separate written authorization to any person or entity,
+including a Restricted Entity. No entity is entitled to such authorization.
+AlephN may grant authorization only for rights it owns or is authorized to
+license.
+
+If a Licensee initiates patent litigation alleging that Licensed Material as
+supplied necessarily infringes a patent, the patent license under Section 2
+terminates upon commencement to the extent permitted by law. This does not
+apply solely to defending against a patent claim or challenging validity of
+a patent asserted against the Licensee.
+
+## 10. Disclaimer of Warranty and Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSED MATERIAL AND
+THIS LICENSE ARE PROVIDED “AS IS”, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+NON-INFRINGEMENT, ACCURACY, RELIABILITY, SECURITY, AND ENFORCEABILITY.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, NO LICENSOR, CONTRIBUTOR,
+OR LICENSE MAINTAINER SHALL BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING OUT OF OR
+RELATING TO THE LICENSED MATERIAL OR THIS LICENSE, WHETHER IN CONTRACT,
+TORT, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+For purposes of this Section, a License Maintainer means AlephN or any
+person or entity responsible for drafting, maintaining, publishing, or
+providing general interpretive guidance concerning this License.
+
+The maintenance, publication, interpretation, or administration of this
+License does not, by itself, establish ownership of Licensed Material,
+responsibility for a Licensee's conduct, or authority to act on behalf of a
+Licensor.
+
+NOTHING IN THIS LICENSE EXCLUDES OR LIMITS LIABILITY THAT CANNOT LAWFULLY BE
+EXCLUDED OR LIMITED.
+
+## 11. General Provisions
+
+This License does not restrict activities independently lawful without
+authorization, including statutory exceptions and limitations. Sections 2
+through 7 define the scope and conditions of intellectual property
+authorization.
+
+Procedural and documentation obligations operate as contractual obligations
+to the extent enforceable. Breach of a contractual obligation does not
+independently establish infringement unless applicable legal requirements
+are satisfied.
+
+Nothing requires conduct prohibited by competition, antitrust, or other
+mandatory law. Invalid provisions are severable to the extent the remainder
+can operate independently. Failure to enforce is not a general waiver.
+
+The expressly designated version governs; later versions, assessments,
+guidance, and organizational policies do not independently modify its
+conditions. No registry independently creates restricted status.
+
+English is authoritative unless law requires otherwise or the Licensor
+expressly agrees otherwise. No agency, partnership, affiliation, or
+independently enforceable third-party rights are established. No exclusive
+jurisdiction is designated.
+
+## END OF TERMS AND CONDITIONS
+
+## APPENDIX: How to Apply
+
+Copyright (c) 2026 loganchef
+
 Licensed under the AlephN Reciprocal License, Version 1.0 (ARL-1.0).
+
 https://alephn.org/licenses/arl-1.0
+
 SPDX-License-Identifier: LicenseRef-AlephN-ARL-1.0
 
-This Appendix is informational and does not establish additional licensing conditions.
+This Appendix is informational and does not establish additional licensing
+conditions.
