@@ -256,6 +256,17 @@ Ciphora 集成了 [Cimbar（彩色图标矩阵条码）](https://github.com/sz3/
 | Android             | `Ciphora_*.apk`            |
 | iOS                 | `Ciphora_*.ipa`            |
 | 浏览器扩展          | `ciphora-extension-*.zip`  |
+| 便携版（全平台）    | `Ciphora_*-portable.zip`   |
+
+### 便携版
+
+`Ciphora_*-portable.zip` 里在应用旁边带了一个 `portable` 标记文件。存在该标记时，Ciphora 会把密码库、设置和设备 ID 存到**可执行文件同目录的 `ciphora-data/`**，而不是系统应用数据目录 —— 因此整个应用 + 数据可以放进 U 盘随身携带。
+
+- Windows：解压后直接运行 `.exe`（需要 WebView2 运行时，Win10/11 一般已预装）。
+- macOS：解压后，从 `portable` 标记所在目录运行 `Ciphora.app`。
+- Linux：解压后，从 `portable` 标记所在目录运行 `.AppImage`。
+
+> 便携版**加密方式不变**（仍是 AES-256-GCM 密码库），只是数据放在应用旁边。请保管好 U 盘。
 
 ### 从源码构建
 

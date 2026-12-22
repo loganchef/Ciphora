@@ -92,6 +92,7 @@ jobs:
             - **Android**: `Ciphora_*.apk`
             - **iOS**: `Ciphora_*.ipa`（需要自签或 TestFlight）
             - **浏览器扩展**: `ciphora-extension-*.zip`（Chrome/Edge 开发者模式加载）
+            - **便携版**: `Ciphora_*-portable.zip`（解压即用；数据保存在同目录 `ciphora-data/`，可放 U 盘）
           releaseDraft: false
           prerelease: false
           args: --target ${{ matrix.target }}
@@ -118,6 +119,47 @@ jobs:
         with:
           tag_name: ${{ github.ref_name }}
           files: src-tauri/target/release/bundle/appimage/*.AppImage
+          overwrite_files: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Package portable build
+        shell: bash
+        run: |
+          set -e
+          TARGET="${{ matrix.target }}"
+          PLATFORM="${{ matrix.platform }}"
+          ARCH="${{ matrix.arch }}"
+          NAME="Ciphora-${{ github.ref_name }}-${PLATFORM}-${ARCH}-portable"
+          STAGE="portable/${NAME}"
+          rm -rf "$STAGE"
+          mkdir -p "$STAGE"
+          # 标记文件：存在则应用把数据写到可执行文件旁的 ciphora-data/
+          touch "$STAGE/portable"
+          REL="src-tauri/target/${TARGET}/release"
+          [ -d "$REL" ] || REL="src-tauri/target/release"
+          if [ "$PLATFORM" = "windows" ]; then
+            EXE=$(find "$REL" -maxdepth 1 -name '*.exe' ! -name '*build-script*' | head -n1)
+            [ -n "$EXE" ] && cp "$EXE" "$STAGE/"
+          elif [ "$PLATFORM" = "macos" ]; then
+            APP=$(ls -d "$REL/bundle/macos/"*.app 2>/dev/null | head -n1)
+            [ -n "$APP" ] && cp -R "$APP" "$STAGE/"
+          else
+            APPIMAGE=$(ls "$REL/bundle/appimage/"*.AppImage 2>/dev/null | grep -vi zsync | head -n1)
+            [ -n "$APPIMAGE" ] && cp "$APPIMAGE" "$STAGE/"
+          fi
+          if [ "$PLATFORM" = "windows" ]; then
+            powershell -NoProfile -Command "Compress-Archive -Path 'portable/${NAME}/*' -DestinationPath 'portable/${NAME}.zip' -Force"
+          else
+            (cd portable && zip -r -q "${NAME}.zip" "${NAME}")
+          fi
+          ls -la portable/
+
+      - name: Upload portable build to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          files: portable/*.zip
           overwrite_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

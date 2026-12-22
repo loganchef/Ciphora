@@ -256,6 +256,17 @@ Get the installer for your platform from [Releases](https://github.com/loganchef
 | Android             | `Ciphora_*.apk`            |
 | iOS                 | `Ciphora_*.ipa`            |
 | Browser extension   | `ciphora-extension-*.zip`  |
+| Portable (all OS)   | `Ciphora_*-portable.zip`   |
+
+### Portable edition
+
+`Ciphora_*-portable.zip` contains a `portable` marker next to the app. When that marker is present, Ciphora stores its vault, settings and device ID in a `ciphora-data/` folder **next to the executable** instead of the system app-data directory — so the whole thing (app + data) can live on a USB drive and travel with you.
+
+- Windows: unzip, run the `.exe` (WebView2 runtime is required; preinstalled on Windows 10/11).
+- macOS: unzip, run `Ciphora.app` from the same folder as the `portable` marker.
+- Linux: unzip, run the `.AppImage` from the same folder as the `portable` marker.
+
+> The portable vault is **not encrypted differently** — it is the same AES-256-GCM vault; it simply lives next to the app. Keep the USB drive safe.
 
 ### Build from Source
 

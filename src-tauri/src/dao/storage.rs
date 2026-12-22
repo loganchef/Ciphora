@@ -5,9 +5,50 @@ pub const CURRENT_SPACE_MARKER: &str = "current_space.txt";
 
 /// 获取应用数据目录
 pub async fn get_app_data_dir(app: &AppHandle) -> Result<PathBuf, String> {
+    // 便携模式：当可执行文件（或 .app / .AppImage）同目录存在 `portable` 标记文件时，
+    // 数据写到其旁的 ciphora-data/ 目录，方便放到 U 盘随身携带。
+    if let Some(dir) = portable_data_dir() {
+        std::fs::create_dir_all(&dir)
+            .map_err(|e| format!("创建便携数据目录失败: {}", e))?;
+        return Ok(dir);
+    }
     app.path()
         .app_data_dir()
         .map_err(|e| format!("获取应用数据目录失败: {}", e))
+}
+
+/// 便携模式下数据目录（仅当存在 portable 标记时返回）。
+fn portable_data_dir() -> Option<PathBuf> {
+    let base = portable_base_dir()?;
+    if base.join("portable").exists() || base.join("portable.txt").exists() {
+        Some(base.join("ciphora-data"))
+    } else {
+        None
+    }
+}
+
+/// 便携基准目录：可执行文件所在目录（macOS 取 .app 所在目录，Linux AppImage 取 .AppImage 所在目录）。
+fn portable_base_dir() -> Option<PathBuf> {
+    #[cfg(target_os = "linux")]
+    {
+        if let Ok(appimage) = std::env::var("APPIMAGE") {
+            if let Some(dir) = PathBuf::from(appimage).parent() {
+                return Some(dir.to_path_buf());
+            }
+        }
+    }
+    let exe = std::env::current_exe().ok()?;
+    let mut dir = exe.parent()?.to_path_buf();
+    // macOS: .../Ciphora.app/Contents/MacOS/Ciphora → 回到 .app 所在目录
+    if let Some(app_dir) = dir
+        .ancestors()
+        .find(|p| p.extension().and_then(|e| e.to_str()) == Some("app"))
+    {
+        if let Some(parent) = app_dir.parent() {
+            dir = parent.to_path_buf();
+        }
+    }
+    Some(dir)
 }
 
 /// 获取当前正在使用的空间名称
