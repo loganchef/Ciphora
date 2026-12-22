@@ -1,0 +1,9 @@
+Ciphora
+Copyright (c) 2026 loganchef
+
+Licensed under the AlephN Reciprocal License, Version 1.0 (ARL-1.0).
+https://alephn.org/licenses/arl-1.0
+SPDX-License-Identifier: LicenseRef-AlephN-ARL-1.0
+
+ARL-1.0 is a source-available license (not OSI-approved).
+The full license text is in the LICENSE file at the project root.

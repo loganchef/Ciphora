@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/Version-2.0.0-blue.svg?style=flat-square">
     <img src="https://img.shields.io/badge/Backend-Rust%20%2B%20Tauri%202.0-orange.svg?style=flat-square">
     <img src="https://img.shields.io/badge/Frontend-React%2018-61dafb.svg?style=flat-square">
-    <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square">
+    <img src="https://img.shields.io/badge/License-ARL_1.0-orange.svg?style=flat-square">
     <img src="https://img.shields.io/badge/Platform-Windows%20|%20macOS%20|%20Linux%20|%20Android%20|%20iOS-lightgrey.svg?style=flat-square">
     <img src="https://img.shields.io/github/stars/loganchef/Ciphora?style=flat-square">
   </p>
@@ -338,7 +338,9 @@ Pull requests are welcome.
 
 ## License
 
-[MIT License](./LICENSE) · Copyright © 2025 Ciphora
+[AlephN Reciprocal License 1.0 (ARL-1.0)](./LICENSE) · Copyright © 2026 loganchef
+
+> ARL-1.0 is a **source-available** license (not OSI-approved). See [NOTICE.txt](./NOTICE.txt).
 
 <div align="center">
   <br>

@@ -954,7 +954,7 @@ const SettingsView = ({ onLogout, settings: initialSettings, onSettingsUpdate })
                                 <span>{t('settings.donation.sponsor')}</span>
                             </a>
                             <div className="text-center pt-1 border-t border-gray-50 mt-2">
-                                <p className="text-[10px] text-gray-400 font-medium">{appInfo.name} v{appInfo.version} | MIT License</p>
+                                <p className="text-[10px] text-gray-400 font-medium">{appInfo.name} v{appInfo.version} | ARL-1.0</p>
                             </div>
                         </div>
                     </div>

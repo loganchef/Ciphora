@@ -32,7 +32,7 @@
     "mobile"
   ],
   "author": "loganchef <cubo@binrc.com>",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.12",
     "@tailwindcss/vite": "^4.1.12",

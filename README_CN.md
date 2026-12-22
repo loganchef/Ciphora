@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/版本-2.0.0-blue.svg?style=flat-square">
     <img src="https://img.shields.io/badge/后端-Rust%20%2B%20Tauri%202.0-orange.svg?style=flat-square">
     <img src="https://img.shields.io/badge/前端-React%2018-61dafb.svg?style=flat-square">
-    <img src="https://img.shields.io/badge/协议-MIT-yellow.svg?style=flat-square">
+    <img src="https://img.shields.io/badge/协议-ARL_1.0-orange.svg?style=flat-square">
     <img src="https://img.shields.io/badge/平台-Windows%20|%20macOS%20|%20Linux%20|%20Android%20|%20iOS-lightgrey.svg?style=flat-square">
     <img src="https://img.shields.io/github/stars/loganchef/Ciphora?style=flat-square">
   </p>
@@ -338,7 +338,9 @@ JavaScript 运行时在密钥管理上有公认的缺陷 —— 垃圾回收不�
 
 ## 开源协议
 
-[MIT License](./LICENSE) · Copyright © 2025 Ciphora
+[AlephN 对等许可 1.0（ARL-1.0）](./LICENSE) · Copyright © 2026 loganchef
+
+> ARL-1.0 是 “源码可见”（source-available）协议，**并非 OSI 认可的开源协议**。见 [NOTICE.txt](./NOTICE.txt)。
 
 <div align="center">
   <br>
