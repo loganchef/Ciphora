@@ -27,10 +27,6 @@ jobs:
             target: x86_64-unknown-linux-gnu
             arch: x64
             platform: linux
-          - os: macos-latest
-            target: universal-apple-darwin
-            arch: universal
-            platform: macos
 
     runs-on: ${{ matrix.os }}
 
@@ -151,6 +147,68 @@ jobs:
           ls -la portable/
 
       - name: Upload portable build to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          files: portable/*.zip
+          overwrite_files: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # ─── Desktop: macOS (universal) ─────────────────────────────────────────────
+  # 单独成 job 并排在 build-ios 之后：macOS runner 并发有限，
+  # 并行时桌面 macOS 任务容易抢不到 runner 而被取消。
+  build-desktop-macos:
+    needs: build-ios
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - name: Install frontend dependencies
+        run: npm install
+
+      - name: Build Tauri app (universal)
+        run: npm run tauri -- build --target universal-apple-darwin
+
+      - name: Upload macOS bundles to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          files: |
+            src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg
+            src-tauri/target/universal-apple-darwin/release/bundle/macos/*.app.tar.gz
+          overwrite_files: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Package portable build (macOS)
+        shell: bash
+        run: |
+          set -e
+          NAME="Ciphora-${{ github.ref_name }}-macos-universal-portable"
+          STAGE="portable/${NAME}"
+          rm -rf "$STAGE"
+          mkdir -p "$STAGE"
+          touch "$STAGE/portable"
+          APP=$(ls -d "src-tauri/target/universal-apple-darwin/release/bundle/macos/"*.app 2>/dev/null | head -n1)
+          [ -n "$APP" ] && cp -R "$APP" "$STAGE/"
+          (cd portable && zip -r -q "${NAME}.zip" "${NAME}")
+          ls -la portable/
+
+      - name: Upload portable build to Release (macOS)
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ github.ref_name }}
